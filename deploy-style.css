@@ -1,0 +1,129 @@
+@font-face {
+  font-family: 'starborn';
+  src: url('/fonts/Starborn.woff2') format('woff2'), /* Melhor formato primeiro */
+       url('/fonts/Starborn.otf') format('opentype'); /* Fallback */
+}
+
+
+
+/*tema claro / escuro */
+    :root{
+        --bg-btn:#DF5CA8;
+        --bg-image: url("/images/rosa4k.png");
+        --texto:#FFF0F5;
+        --borda:#FFEDE0;
+        --caixa: #FFAEE0;
+        --acao:#2563eb;
+    }
+
+    [data-tema="escuro"]{
+        --bg-btn:#77618c;
+        --bg-image: url("/images/roxo4k.png");
+        --texto:#e5e7eb;
+        --borda: #d2bbf2;
+        --caixa:#8268a6;
+        --acao: #38bdf8;
+    }
+
+    /* estilos padrão */
+
+    *{
+        box-sizing:border-box;
+        background-position:center;
+        background-size:cover;
+        font-family:'starborn';
+        text-shadow: 0 2px 3px #0000004b;
+    }
+
+    input::placeholder{
+        color: var(--texto);
+        opacity:0.6;
+    }
+    .newsletter{
+        text-shadow: 0 2px 3px #4a014a;
+    }
+    html, body{
+        height:100%;
+    }
+    body{
+        margin:0;
+        font-family:Arial;
+        min-height:100vh;
+        display:flex;
+        flex-direction:column;
+        background-image: var(--bg-image);
+        color: var(--texto);
+    }
+    .topo{
+        border-bottom:1px solid var(--borda);
+    }
+    .topo .container{
+        display:flex;
+        align-items:center;
+        justify-content:space-around;
+        padding: .75rem 1rem;
+
+    }
+    .caixa{
+        border:3px solid var(--borda);
+        background-color: var(--caixa);
+        border-radius: .5rem;
+        padding: 2rem 1rem;
+        margin: 1.5rem auto;
+        max-width:80%;
+    
+    }
+    h1{
+        margin-bottom: .5rem;
+        font-size: 1.6rem;
+    }
+    p{
+        margin: 1rem 0;
+    }
+    form{
+        display: grid;
+        gap: .5rem;
+
+    }
+    label{
+        font-weight:600;
+    }
+    input{
+        padding: .7rem .9rem;
+        border:1px solid var(--borda);
+        border-radius: .5rem;
+        background-color: var(--bg-btn);
+        color:var(--texto);
+    }
+
+    .btn{
+        padding: .6rem .9rem;
+        border: 1px solid var(--borda);
+        background-color: var(--bg-btn);
+        color: var(--texto);
+        border-radius: .5rem;
+        cursor:pointer;
+        max-width:200px;
+    }
+
+    .btn.primario{
+        margin-top:1rem;
+        background-color: var(--bg-btn);
+        color:#FFF;
+    }
+    .rodape{
+        border-top: 1px solid var(--borda);
+        height: 65px;
+        display: flex;
+        align-items: center;
+        justify-content:center;
+        margin-top:auto;
+        color:var(--texto);
+        
+
+    }
+    .shadow{
+         text-shadow: 0 2px 3px #4a014a;
+    }
+
+

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NewsLetter</title>
+    <link rel="stylesheet" href="deploy-style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header class="topo">
+        <div class="container">
+        <strong class="newsletter">NewsLetter</strong>
+        <button id="btnTema"class="btn">Alternar Tema</button>
+    </header>
+
+<main class="container">
+    <section class="caixa">
+
+    <h1>inscreva-se</h1>
+    <p>receba novidades no seu email sem spam.</p>
+
+    <form>
+        <label> Nome</label>
+        <input type="text" name="nome" id="nome" placeholder="seu nome">
+        <label> Email</label>
+        <input type="text" name="email" id="email" placeholder="seu email">
+
+        <button type="submit" class="btn primario">Quero receber</button>
+    </form>
+    </section>
+</main>
+<footer class="rodape">
+    <div class="container">
+        <small class="shadow">NewsLetter<span class="shadow" id="ano"></span></small>
+    </div>
+</footer>
+</body>
+</html>
