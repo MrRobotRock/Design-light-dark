@@ -1,7 +1,7 @@
 @font-face {
   font-family: 'starborn';
-  src: url('/fonts/Starborn.woff2') format('woff2'), /* Melhor formato primeiro */
-       url('/fonts/Starborn.otf') format('opentype'); /* Fallback */
+  src: url('./fonts/Starborn.woff2') format('woff2'), /* Melhor formato primeiro */
+       url('./fonts/Starborn.otf') format('opentype'); /* Fallback */
 }
 
 
@@ -9,7 +9,7 @@
 /*tema claro / escuro */
     :root{
         --bg-btn:#DF5CA8;
-        --bg-image: url("/images/rosa4k.png");
+        --bg-image: url("./images/rosa4k.png");
         --texto:#FFF0F5;
         --borda:#FFEDE0;
         --caixa: #FFAEE0;
@@ -18,7 +18,7 @@
 
     [data-tema="escuro"]{
         --bg-btn:#77618c;
-        --bg-image: url("/images/roxo4k.png");
+        --bg-image: url("./images/roxo4k.png");
         --texto:#e5e7eb;
         --borda: #d2bbf2;
         --caixa:#8268a6;
